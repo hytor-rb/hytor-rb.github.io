@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hytor-rb.github.io/sitemap.xml

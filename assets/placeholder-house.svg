@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Фото уточняется">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8EEF3"/><stop offset="1" stop-color="#D5DEE6"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<path d="M0 330 C120 300 220 340 330 318 C440 296 540 336 640 312 L640 400 L0 400Z" fill="#C3CFD9"/>
+<g transform="translate(220 120)">
+<path d="M10 90 L100 20 L190 90 L190 170 L10 170Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-4 96 L100 12 L204 96" fill="none" stroke="#64748B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84" y="108" width="32" height="62" rx="3" fill="#94A3B8"/>
+<rect x="30" y="104" width="34" height="30" rx="3" fill="#CBD5E1" stroke="#94A3B8" stroke-width="3"/>
+<rect x="136" y="104" width="34" height="30" rx="3" fill="#CBD5E1" stroke="#94A3B8" stroke-width="3"/>
+<rect x="140" y="0" width="16" height="42" fill="#94A3B8"/>
+</g></svg>
