@@ -89,6 +89,13 @@ p{margin:0 0 1em}
 .switch a.is-active,.filters button.is-active{background:var(--blue);border-color:var(--blue);color:#fff}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
 .filters .lbl{font-size:14px;color:var(--ink2);margin-right:4px}
+.filters .lot-search{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.filters .lot-search .lbl{margin:0}
+.filters input[data-lot-search]{width:176px;max-width:100%;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font:500 14px/1.3 var(--sans)}
+.filters input[data-lot-search]:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.lot-no{margin:0 0 2px;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--ink2)}
+.lot-no-vip{color:var(--gold-d)}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--ink2)}
 
 /* Сетка карточек: 3 → 2 → 1 */
