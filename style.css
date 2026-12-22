@@ -190,6 +190,9 @@ p{margin:0 0 1em}
 .cta-banner h2{color:#fff;max-width:640px}
 .cta-banner .acts{display:flex;gap:12px;flex-wrap:wrap}
 .cta-banner p{margin:10px 0 0;max-width:640px;color:#E2E8F0}
+.cta-banner .btn-viber{background:#7360F2;color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-banner .btn-viber:hover{background:#5E4CD6}
+@media (max-width:639px){.cta-banner .acts{width:100%}.cta-banner .acts .btn{flex:1 1 220px}}
 
 /* /rieltoram/: Viber и веб-секретарь */
 .section-duo{padding-top:0}
@@ -201,10 +204,20 @@ p{margin:0 0 1em}
 .duo-card ul{margin:0;padding-left:20px;font-size:15px}
 .duo-card li+li{margin-top:8px}
 
+/* /rieltoram/: три шага про старые видео */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media (max-width:767px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step-card{padding:22px;gap:10px}
+.step-card h3{font-family:var(--serif);font-size:19px}
+.step-card p{margin:0;color:var(--ink2);font-size:15px}
+
 /* /rieltoram/: карточки тарифов */
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
 @media (max-width:639px){.plans{grid-template-columns:minmax(0,1fr)}}
 .plan{padding:24px;gap:14px}
+.safe-start{grid-column:1 / -1;background:#FFF7E8;border:2px solid var(--gold);border-radius:var(--r);padding:22px 24px}
+.safe-start h3{font-family:var(--serif);font-size:21px;margin-bottom:8px}
+.safe-start p{margin:0;font-size:16.5px}
 .plan-extra{border-color:#F3D6A8;grid-column:1 / -1}
 .plan-name{margin:0;font:600 17px/1.3 var(--sans);color:var(--blue)}
 .plan-price{margin:0;font:700 38px/1.1 var(--serif);color:var(--ink)}
