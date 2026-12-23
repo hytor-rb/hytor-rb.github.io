@@ -22,7 +22,44 @@ h1{font-family:Georgia,"PT Serif","Times New Roman",serif;font-size:clamp(26px,7
 .help li{margin:4px 0}
 .trust{margin:0 0 24px;padding:12px 16px;background:#EFE8D2;border-left:4px solid #1F4D3A;border-radius:0 12px 12px 0;
   font-size:14.5px;line-height:1.4;color:#3C4A41}
-.site-link{display:block;text-align:center;color:#1F4D3A;font-size:16.5px;font-weight:600;line-height:1.35;padding:10px 0 14px;text-underline-offset:4px}</style></head><body><main class="go"><span class="badge">Telegram-канал @hytor_by</span><h1>Хутора и Дома Беларуси</h1><p class="lead">Дома за 1 базовую, уединённые хутора и дачи с адресами, картой расположения и контактами.</p><a class="btn btn-main" href="tg://resolve?domain=hytor_by">✈️ Открыть Telegram-канал @hytor_by</a><a class="btn btn-alt" href="https://t.me/hytor_by" target="_blank" rel="noopener">🌐 Открыть через браузер (t.me/hytor_by)</a><button type="button" class="btn btn-copy" id="copy-btn" data-text="hytor_by">📋 Скопировать hytor_by для поиска</button><a class="btn btn-viber" href="https://invite.viber.com/?g2=AQA%2F8bfZTPWFXVenYjrZ3CiSrjrf3Z1djCyDEnNh3AXvGzbuXXfoGTyqFdAPwxYi" target="_blank" rel="noopener">💬 Открыть Viber-канал</a><section class="help"><h2>Не открывается Telegram?</h2><ol><li>Нажмите ⋮ (три точки в правом верхнем углу) → «Открыть в браузере».</li><li>Или откройте Telegram → поиск 🔍 → введите hytor_by.</li></ol></section><p class="trust">Я не риелтор и дома не продаю. Собираю официальные лоты и объявления с адресами, картой расположения и контактами.</p><a class="site-link" href="/">Смотреть витрину на сайте →</a><a class="site-link" href="/rieltoram/">Для риелторов: автоматизация TikTok + Telegram + Viber →</a></main><script>(function(){
+.site-link{display:block;text-align:center;color:#1F4D3A;font-size:16.5px;font-weight:600;line-height:1.35;padding:10px 0 14px;text-underline-offset:4px}
+
+.inapp-bar{display:block;margin:0 0 18px;padding:12px 14px;background:#FFF7E8;border:2px solid #D99B26;border-radius:12px;
+  color:#1F2A24;font-size:15px;line-height:1.45;overflow-wrap:break-word}
+.inapp-bar[hidden]{display:none}
+.inapp-bar p{margin:0}
+.inapp-open{display:block;margin-top:10px;padding:11px 12px;border-radius:10px;background:#1F2A24;color:#fff;
+  font-weight:700;text-align:center;text-decoration:none}
+main>.inapp-bar{width:calc(100% - 32px);max-width:760px;margin:12px auto}</style></head><body><main class="go"><div class="inapp-bar" hidden><p>↗ Открыли из TikTok или Instagram? Чтобы кнопки Viber и Telegram сработали, нажмите ⋮ в правом верхнем углу → «Открыть в браузере».</p></div><span class="badge">Telegram-канал @hytor_by</span><h1>Хутора и Дома Беларуси</h1><p class="lead">Дома за 1 базовую, уединённые хутора и дачи с адресами, картой расположения и контактами.</p><a class="btn btn-main" href="tg://resolve?domain=hytor_by">✈️ Открыть Telegram-канал @hytor_by</a><a class="btn btn-alt" href="https://t.me/hytor_by" target="_blank" rel="noopener">🌐 Открыть через браузер (t.me/hytor_by)</a><button type="button" class="btn btn-copy" id="copy-btn" data-text="hytor_by">📋 Скопировать hytor_by для поиска</button><a class="btn btn-viber" href="https://invite.viber.com/?g2=AQA%2F8bfZTPWFXVenYjrZ3CiSrjrf3Z1djCyDEnNh3AXvGzbuXXfoGTyqFdAPwxYi" target="_blank" rel="noopener">💬 Открыть Viber-канал</a><section class="help"><h2>Не открывается Telegram?</h2><ol><li>Нажмите ⋮ (три точки в правом верхнем углу) → «Открыть в браузере».</li><li>Или откройте Telegram → поиск 🔍 → введите hytor_by.</li></ol></section><p class="trust">Я не риелтор и дома не продаю. Собираю официальные лоты и объявления с адресами, картой расположения и контактами.</p><a class="site-link" href="/">Смотреть витрину на сайте →</a><a class="site-link" href="/rieltoram/">Для риелторов: автоматизация TikTok + Telegram + Viber →</a></main><script>(function(){
+  var ua=navigator.userAgent||'';
+  if(!/tiktok|bytedance|musical_ly|bytelocale|instagram|fban|fbav/i.test(ua))return;
+  var bar=document.querySelector('.inapp-bar');if(bar)bar.hidden=false;
+  if(!/android/i.test(ua))return;
+  var here=encodeURIComponent(location.href);
+  function intent(path,scheme,extra,fallback){
+    return 'intent://'+path+'#Intent;scheme='+scheme+';'+extra+'S.browser_fallback_url='+fallback+';end';
+  }
+  [].forEach.call(document.querySelectorAll('a[href]'),function(a){
+    var h=a.getAttribute('href'),m,to='';
+    if((m=h.match(/^(?:tg:\/\/resolve\?domain=|https:\/\/t\.me\/)([A-Za-z0-9_]+)$/))){
+      to=intent('resolve?domain='+m[1],'tg','package=org.telegram.messenger;',encodeURIComponent('https://t.me/'+m[1]));
+    }else if(/^https:\/\/invite\.viber\.com\/[^#]*$/i.test(h)){
+      to=intent(h.slice(8),'https','package=com.viber.voip;',encodeURIComponent(h));
+    }else if((m=h.match(/^viber:\/\/chat\?number=((?:%2B|\+)?[0-9]+)$/i))){
+      to=intent('chat?number='+m[1],'viber','package=com.viber.voip;',here);
+    }
+    if(to){a.setAttribute('href',to);a.removeAttribute('target')}
+  });
+  if(bar){
+    var o=document.createElement('a');
+    o.className='inapp-open';o.textContent='Открыть страницу в браузере';
+    o.href=intent(location.host+location.pathname+location.search,'https',
+      'action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;',here);
+    bar.appendChild(o);
+  }
+})();
+
+(function(){
   var b=document.getElementById('copy-btn');if(!b)return;
   var text=b.getAttribute('data-text')||'hytor_by',orig=b.textContent,timer;
   function flash(msg){b.textContent=msg;clearTimeout(timer);timer=setTimeout(function(){b.textContent=orig},3000)}

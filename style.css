@@ -192,7 +192,9 @@ p{margin:0 0 1em}
 .cta-banner p{margin:10px 0 0;max-width:640px;color:#E2E8F0}
 .cta-banner .btn-viber{background:#7360F2;color:#fff;border-color:rgba(255,255,255,.35)}
 .cta-banner .btn-viber:hover{background:#5E4CD6}
-@media (max-width:639px){.cta-banner .acts{width:100%}.cta-banner .acts .btn{flex:1 1 220px}}
+.cta-banner .btn-copy-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.cta-banner .btn-copy-ghost:hover{background:rgba(0,0,0,.18)}
+@media (max-width:639px){.cta-banner .acts{width:100%;flex-direction:column}.cta-banner .acts .btn{flex:0 0 auto;width:100%}}
 
 /* /rieltoram/: Viber и веб-секретарь */
 .section-duo{padding-top:0}
@@ -243,3 +245,11 @@ p{margin:0 0 1em}
   display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
 .foot-bottom a{color:var(--ink2);text-decoration:underline;margin-left:14px}
 @media (max-width:639px){.section{padding:38px 0}.hero{padding:52px 0 60px}.cta-banner{padding:28px 22px}.foot-bottom a{margin:0 14px 0 0}}
+
+.inapp-bar{display:block;margin:0 0 18px;padding:12px 14px;background:#FFF7E8;border:2px solid #D99B26;border-radius:12px;
+  color:#1F2A24;font-size:15px;line-height:1.45;overflow-wrap:break-word}
+.inapp-bar[hidden]{display:none}
+.inapp-bar p{margin:0}
+.inapp-open{display:block;margin-top:10px;padding:11px 12px;border-radius:10px;background:#1F2A24;color:#fff;
+  font-weight:700;text-align:center;text-decoration:none}
+main>.inapp-bar{width:calc(100% - 32px);max-width:760px;margin:12px auto}
