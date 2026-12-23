@@ -250,6 +250,4 @@ p{margin:0 0 1em}
   color:#1F2A24;font-size:15px;line-height:1.45;overflow-wrap:break-word}
 .inapp-bar[hidden]{display:none}
 .inapp-bar p{margin:0}
-.inapp-open{display:block;margin-top:10px;padding:11px 12px;border-radius:10px;background:#1F2A24;color:#fff;
-  font-weight:700;text-align:center;text-decoration:none}
 main>.inapp-bar{width:calc(100% - 32px);max-width:760px;margin:12px auto}
