@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Объекты партнёров по всей Беларуси | hytordom.by</title>
+<meta name="description" content="Проверенные дома, хутора, дачи и участки от подключённых риелторов и агентств">
+<link rel="canonical" href="https://hytordom.by/partners/">
+<style>
+:root{color-scheme:light;--bg:#F6F2E9;--card:#fff;--ink:#22291F;--muted:#626B5D;
+--green:#1E6B43;--green-dark:#155232;--line:#E4DDCC;--amber:#8A5300;--amber-bg:#FFE9BD}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+header{padding:20px 0 8px}
+.back{display:inline-block;margin-bottom:18px;text-decoration:none;font-weight:600}
+h1{margin:0 0 8px;font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15;letter-spacing:-.015em}
+.lead{margin:0 0 16px;max-width:62ch;color:var(--muted)}
+.btn{display:inline-block;padding:11px 18px;border-radius:12px;border:2px solid var(--green);
+background:var(--green);color:#fff;font-weight:600;text-align:center;text-decoration:none;
+cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn:hover{background:var(--green-dark);border-color:var(--green-dark)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:#E8F0E9}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px;padding:14px;
+background:var(--card);border:1px solid var(--line);border-radius:18px}
+.filters label{display:flex;flex-direction:column;gap:4px;font-size:.82rem;color:var(--muted);min-width:0;flex:1 1 100%}
+.filters input,.filters select{width:100%;padding:10px 12px;border:1px solid var(--line);
+border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:1rem}
+.count{margin:0 0 12px;font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.card{display:flex;flex-direction:column;overflow:hidden;background:var(--card);
+border:1px solid var(--line);border-radius:18px}
+.card[hidden],.empty[hidden]{display:none}
+.photo{position:relative;aspect-ratio:4/3;background:#E9E5D8}
+.photo svg,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badges{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.badge{padding:3px 10px;border-radius:999px;background:#fff;color:var(--green-dark);
+font-size:.82rem;font-weight:600}
+.badge.deposit{background:var(--amber-bg);color:var(--amber)}
+.body{display:flex;flex:1;flex-direction:column;gap:8px;padding:14px 16px 16px;overflow-wrap:anywhere}
+.price{margin:0;font-size:1.4rem;font-weight:700;color:var(--green)}
+.price small{margin-left:8px;font-size:.92rem;font-weight:400;color:var(--muted)}
+h2{margin:0;font-size:1.08rem;line-height:1.3}
+.place,.desc,.partner{margin:0;font-size:.92rem;color:var(--muted)}
+.params{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.params li{padding:2px 9px;border-radius:8px;background:var(--bg);font-size:.86rem}
+.partner{margin-top:auto;padding-top:6px;border-top:1px solid var(--line)}
+.empty{padding:32px 16px;text-align:center;color:var(--muted)}
+.realtors{margin:36px 0;padding:24px;border-radius:20px;background:#E8F0E9;border:1px solid #CFDFD2}
+.realtors p{margin:0 0 16px;max-width:68ch;font-size:1.05rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:0 0 24px;font-size:.85rem;color:var(--muted)}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.filters label{flex:1 1 200px}.filters .search{flex-basis:100%;order:-1}}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nophoto" viewBox="0 0 400 300"><rect width="400" height="300" fill="#E9E5D8"/><path d="M120 160l80-62 80 62v70H120z" fill="#C9D6C8"/><path d="M100 165l100-78 100 78" fill="none" stroke="#1E6B43" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="180" width="36" height="50" fill="#1E6B43"/></symbol></svg>
+<div class="wrap">
+<header>
+<a class="back" href="https://hytordom.by/">← На главную hytordom.by</a>
+<h1>Объекты партнёров по всей Беларуси</h1>
+<p class="lead">Проверенные дома, хутора, дачи и участки от подключённых риелторов и агентств</p>
+<a class="btn ghost" href="https://t.me/hytor_by" target="_blank" rel="noopener">Telegram-канал @hytor_by</a>
+</header>
+<main>
+<form class="filters" id="filters">
+<label>Область<select name="region"><option value="">Все области</option><option value="Брестская область">Брестская область</option><option value="Витебская область">Витебская область</option><option value="Гомельская область">Гомельская область</option><option value="Гродненская область">Гродненская область</option><option value="Минская область">Минская область</option><option value="Могилёвская область">Могилёвская область</option><option value="г. Минск">г. Минск</option></select></label><label>Категория<select name="category"><option value="">Все категории</option><option value="Дом">Дом</option><option value="Хутор">Хутор</option><option value="Дача">Дача</option><option value="Участок">Участок</option><option value="Квартира">Квартира</option><option value="Коммерческая">Коммерческая</option></select></label><label class="search">Поиск<input type="search" name="q" autocomplete="off" placeholder="Район, деревня, название, код лота"></label><label>Сортировка<select name="sort"><option value="new">Сначала новые</option><option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option></select></label>
+</form>
+<p class="count" id="count" aria-live="polite">Найдено объектов: 15</p>
+<div class="grid" id="grid">
+<article class="card" data-i="0" data-region="Брестская область" data-category="Дом" data-partner="demo_rb" data-price="0" data-updated="1798838752" data-search="Жилой дом 110 м² под чистовую отделку в СТ Бытовик, Брестский район Брестская область Брестский район СТ Бытовик, 48, Мухавецкий сельсовет Брест 026">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/026/1.jpg" alt="Жилой дом 110 м² под чистовую отделку в СТ Бытовик, Брестский район" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Дом</span></div></div>
+<div class="body">
+<p class="price">Цена по запросу</p>
+<h2>Жилой дом 110 м² под чистовую отделку в СТ Бытовик, Брестский район</h2>
+<p class="place">Брестская область, Брестский район</p>
+<ul class="params"><li>110 м²</li><li>5 сот.</li><li>комнат: 4</li></ul>
+<p class="desc">Новый одноэтажный жилой дом 2026 года постройки в СТ «Бытовик» (Мухавецкий сельсовет), примерно в 8 км от Бреста и в 400 метрах от дороги на СТ «Радуга», в 2 км от костёла…</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 026</p>
+<a class="btn" href="https://realty.hytordom.by/lot-026/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="1" data-region="Брестская область" data-category="Хутор" data-partner="demo_rb" data-price="24000" data-updated="1798668868" data-search="Хутор в Пружанском районе Брестская область Пружанский Брест 022">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/022/1.jpg" alt="Хутор в Пружанском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Хутор</span></div></div>
+<div class="body">
+<p class="price">24 000 $<small>78 000 BYN</small></p>
+<h2>Хутор в Пружанском районе</h2>
+<p class="place">Брестская область, Пружанский район</p>
+<ul class="params"><li>60 м²</li><li>50 сот.</li><li>комнат: 3</li></ul>
+<p class="desc">Отдельный дом с постройками на краю пущи.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 022</p>
+<a class="btn" href="https://realty.hytordom.by/lot-022/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="2" data-region="Могилёвская область" data-category="Квартира" data-partner="demo_rb" data-price="49000" data-updated="1798668241" data-search="3-комнатная квартира в Могилёве Могилёвская область Могилёвский г. Могилёв, ул. Ленинская Могилёв 020">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/020/1.jpg" alt="3-комнатная квартира в Могилёве" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Квартира</span><span class="badge deposit">Задаток</span></div></div>
+<div class="body">
+<p class="price">49 000 $<small>159 250 BYN</small></p>
+<h2>3-комнатная квартира в Могилёве</h2>
+<p class="place">Могилёвская область, Могилёвский район</p>
+<ul class="params"><li>68 м²</li><li>комнат: 3</li></ul>
+<p class="desc">Просторная квартира рядом со школой и остановкой.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 020</p>
+<a class="btn" href="https://realty.hytordom.by/lot-020/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="3" data-region="Минская область" data-category="Дом" data-partner="demo_rb" data-price="125000" data-updated="1798620278" data-search="Кирпичный дом с газом в Минском районе Минская область Минский Минская область, Минский район, аг. Ратомка, ул. Садовая Минск 001">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/001/1.jpg" alt="Кирпичный дом с газом в Минском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Дом</span></div></div>
+<div class="body">
+<p class="price">125 000 $<small>406 250 BYN</small></p>
+<h2>Кирпичный дом с газом в Минском районе</h2>
+<p class="place">Минская область, Минский район</p>
+<ul class="params"><li>148,5 м²</li><li>12 сот.</li><li>комнат: 5</li></ul>
+<p class="desc">Дом, в который можно заезжать с вещами. На первом этаже кухня-гостиная с выходом на террасу, санузел, котельная и комната, которую удобно отдать старшим или сделать кабинетом…</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 001</p>
+<a class="btn" href="https://realty.hytordom.by/lot-001/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="4" data-region="Минская область" data-category="Дом" data-partner="demo_rb" data-price="89000" data-updated="1798492176" data-search="Дом с мансардой в Дзержинском районе Минская область Дзержинский Минская область, Дзержинский район, г. Фаниполь Минск 013">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/013/1.jpg" alt="Дом с мансардой в Дзержинском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Дом</span><span class="badge deposit">Задаток</span></div></div>
+<div class="body">
+<p class="price">89 000 $<small>289 250 BYN</small></p>
+<h2>Дом с мансардой в Дзержинском районе</h2>
+<p class="place">Минская область, Дзержинский район</p>
+<ul class="params"><li>118 м²</li><li>10 сот.</li><li>комнат: 4</li></ul>
+<p class="desc">Дом с гаражом и ухоженным участком недалеко от Минска. Покупатель внёс задаток, готовим сделку.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 013</p>
+<a class="btn" href="https://realty.hytordom.by/lot-013/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="5" data-region="г. Минск" data-category="Коммерческая" data-partner="demo_rb" data-price="115000" data-updated="1798492176" data-search="Помещение под офис или магазин в Минске г. Минск Первомайский г. Минск, ул. Калиновского Минск 012">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/012/1.jpg" alt="Помещение под офис или магазин в Минске" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Коммерческая</span></div></div>
+<div class="body">
+<p class="price">115 000 $<small>373 750 BYN</small></p>
+<h2>Помещение под офис или магазин в Минске</h2>
+<p class="place">г. Минск, Первомайский район</p>
+<ul class="params"><li>86 м²</li><li>комнат: 3</li></ul>
+<p class="desc">Первый этаж, отдельный вход с улицы и широкие окна под вывеску. Два кабинета, торговый зал, санузел. Перед входом парковка.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 012</p>
+<a class="btn" href="https://realty.hytordom.by/lot-012/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="6" data-region="Витебская область" data-category="Хутор" data-partner="demo_rb" data-price="35000" data-updated="1798492176" data-search="Хутор возле озера в Глубокском районе Витебская область Глубокский Витебская область, Глубокский район, окрестности аг. Удело Полоцк 010">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/010/1.jpg" alt="Хутор возле озера в Глубокском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Хутор</span></div></div>
+<div class="body">
+<p class="price">35 000 $<small>113 750 BYN</small></p>
+<h2>Хутор возле озера в Глубокском районе</h2>
+<p class="place">Витебская область, Глубокский район</p>
+<ul class="params"><li>82 м²</li><li>100 сот.</li><li>комнат: 3</li></ul>
+<p class="desc">Тихое место на пригорке с видом на воду. Дом жилой, рядом гумно и баня. Участок большой, часть занята старым садом.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 010</p>
+<a class="btn" href="https://realty.hytordom.by/lot-010/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="7" data-region="Гродненская область" data-category="Хутор" data-partner="demo_rb" data-price="27000" data-updated="1798492176" data-search="Хутор у леса в Ивьевском районе Гродненская область Ивьевский Гродненская область, Ивьевский район, окрестности аг. Бакшты Лида 009">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/009/1.jpg" alt="Хутор у леса в Ивьевском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Хутор</span></div></div>
+<div class="body">
+<p class="price">27 000 $<small>87 750 BYN</small></p>
+<h2>Хутор у леса в Ивьевском районе</h2>
+<p class="place">Гродненская область, Ивьевский район</p>
+<ul class="params"><li>64 м²</li><li>60 сот.</li><li>комнат: 3</li></ul>
+<p class="desc">Отдельно стоящий дом, до ближайших соседей около полукилометра. Сосновый лес начинается сразу за огородом, до реки ведёт полевая дорога, пешком минут пятнадцать. Дом бревенчатый…</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 009</p>
+<a class="btn" href="https://realty.hytordom.by/lot-009/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="8" data-region="Гомельская область" data-category="Квартира" data-partner="demo_rb" data-price="38500" data-updated="1798492176" data-search="2-комнатная квартира в Гомеле Гомельская область Гомельский г. Гомель, ул. Советская Гомель 008">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/008/1.jpg" alt="2-комнатная квартира в Гомеле" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Квартира</span></div></div>
+<div class="body">
+<p class="price">38 500 $<small>125 125 BYN</small></p>
+<h2>2-комнатная квартира в Гомеле</h2>
+<p class="place">Гомельская область, Гомельский район</p>
+<ul class="params"><li>47,8 м²</li><li>комнат: 2</li></ul>
+<p class="desc">Квартира на втором этаже, без долгих ожиданий лифта. Ремонт можно сделать под себя: стены ровные, окна уже заменены.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 008</p>
+<a class="btn" href="https://realty.hytordom.by/lot-008/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="9" data-region="Гродненская область" data-category="Квартира" data-partner="demo_rb" data-price="73000" data-updated="1798492176" data-search="3-комнатная квартира в Гродно Гродненская область Гродненский г. Гродно, проспект Янки Купалы Гродно 007">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/007/1.jpg" alt="3-комнатная квартира в Гродно" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Квартира</span></div></div>
+<div class="body">
+<p class="price">73 000 $<small>237 250 BYN</small></p>
+<h2>3-комнатная квартира в Гродно</h2>
+<p class="place">Гродненская область, Гродненский район</p>
+<ul class="params"><li>71,2 м²</li><li>комнат: 3</li></ul>
+<p class="desc">Семейная квартира с двумя лоджиями. Детская и спальня выходят во двор. Рядом школа, сад и большой продуктовый магазин.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 007</p>
+<a class="btn" href="https://realty.hytordom.by/lot-007/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="10" data-region="Брестская область" data-category="Квартира" data-partner="demo_rb" data-price="54000" data-updated="1798492176" data-search="2-комнатная квартира в центре Бреста Брестская область Брестский г. Брест, ул. Советская Брест 006">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/006/1.jpg" alt="2-комнатная квартира в центре Бреста" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Квартира</span></div></div>
+<div class="body">
+<p class="price">54 000 $<small>175 500 BYN</small></p>
+<h2>2-комнатная квартира в центре Бреста</h2>
+<p class="place">Брестская область, Брестский район</p>
+<ul class="params"><li>52,3 м²</li><li>комнат: 2</li></ul>
+<p class="desc">Кирпичный дом, толстые стены и тихий двор. Комнаты раздельные, потолки выше, чем в типовых панельках. Окна смотрят на две стороны, поэтому квартиру легко проветрить. Санузел…</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 006</p>
+<a class="btn" href="https://realty.hytordom.by/lot-006/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="11" data-region="г. Минск" data-category="Квартира" data-partner="demo_rb" data-price="62000" data-updated="1798492176" data-search="1-комнатная квартира во Фрунзенском районе г. Минск Фрунзенский г. Минск, ул. Притыцкого Минск 005">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/005/1.jpg" alt="1-комнатная квартира во Фрунзенском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Квартира</span></div></div>
+<div class="body">
+<p class="price">62 000 $<small>201 500 BYN</small></p>
+<h2>1-комнатная квартира во Фрунзенском районе</h2>
+<p class="place">г. Минск, Фрунзенский район</p>
+<ul class="params"><li>39,4 м²</li><li>комнат: 1</li></ul>
+<p class="desc">Светлая квартира с застеклённой лоджией. Во дворе детская площадка, рядом магазины и остановка. Кухонная мебель и техника остаются новым хозяевам.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 005</p>
+<a class="btn" href="https://realty.hytordom.by/lot-005/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="12" data-region="Витебская область" data-category="Дом" data-partner="demo_rb" data-price="18000" data-updated="1798492176" data-search="Дача у озера в Браславском районе Витебская область Браславский Витебская область, Браславский район, д. Слободка Полоцк 004">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/004/1.jpg" alt="Дача у озера в Браславском районе" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Дом</span></div></div>
+<div class="body">
+<p class="price">18 000 $<small>58 500 BYN</small></p>
+<h2>Дача у озера в Браславском районе</h2>
+<p class="place">Витебская область, Браславский район</p>
+<ul class="params"><li>48 м²</li><li>8 сот.</li><li>комнат: 2</li></ul>
+<p class="desc">Небольшой садовый дом для лета: комната, кухня и мансарда. До воды идти минут семь. На участке яблони, смородина и место для лодки под навесом.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 004</p>
+<a class="btn" href="https://realty.hytordom.by/lot-004/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="13" data-region="Брестская область" data-category="Дом" data-partner="demo_rb" data-price="78000" data-updated="1798492176" data-search="Дом из блоков в пригороде Бреста Брестская область Брестский Брестская область, Брестский район, аг. Чернавчицы, ул. Молодёжная Брест 003">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/003/1.jpg" alt="Дом из блоков в пригороде Бреста" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Дом</span></div></div>
+<div class="body">
+<p class="price">78 000 $<small>253 500 BYN</small></p>
+<h2>Дом из блоков в пригороде Бреста</h2>
+<p class="place">Брестская область, Брестский район</p>
+<ul class="params"><li>104 м²</li><li>15 сот.</li><li>комнат: 3</li></ul>
+<p class="desc">Одноэтажный дом без лишних лестниц. Три комнаты, большая кухня, вода и канализация в доме. На участке теплица и гараж, подъезд по асфальту.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 003</p>
+<a class="btn" href="https://realty.hytordom.by/lot-003/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+<article class="card" data-i="14" data-region="Гродненская область" data-category="Дом" data-partner="demo_rb" data-price="32000" data-updated="1798492176" data-search="Деревянный дом под Новогрудком Гродненская область Новогрудский Гродненская область, Новогрудский район, аг. Вселюб, ул. Центральная Барановичи 002">
+<div class="photo"><svg aria-hidden="true"><use href="#nophoto"/></svg><img src="https://realty.hytordom.by/photos/002/1.jpg" alt="Деревянный дом под Новогрудком" loading="lazy" decoding="async" onerror="this.remove()"><div class="badges"><span class="badge">Дом</span></div></div>
+<div class="body">
+<p class="price">32 000 $<small>104 000 BYN</small></p>
+<h2>Деревянный дом под Новогрудком</h2>
+<p class="place">Гродненская область, Новогрудский район</p>
+<ul class="params"><li>76 м²</li><li>25 сот.</li><li>комнат: 3</li></ul>
+<p class="desc">Крепкий бревенчатый дом с печью и пристроенной верандой. Крыша перекрыта, окна заменены. Во дворе баня, сарай и колодец, за участком начинается луг.</p>
+<p class="partner">Каталог недвижимости | Вся Беларусь, лот 002</p>
+<a class="btn" href="https://realty.hytordom.by/lot-002/" target="_blank" rel="noopener">Смотреть объект и задать вопрос →</a>
+</div>
+</article>
+</div>
+<div class="empty" id="empty" hidden><p>Ничего не нашлось. Измените запрос или сбросьте фильтры.</p><p><button class="btn ghost" type="reset" form="filters">Сбросить фильтры</button></p></div>
+<section class="realtors">
+<p>Вы риелтор или агентство в Беларуси? Автоматизируйте каталог, Telegram и Viber и размещайте объекты на витрине hytordom.by</p>
+<div class="actions">
+<a class="btn" href="https://realty.hytordom.by" target="_blank" rel="noopener">Смотреть демо-каталог</a>
+<a class="btn ghost" href="https://t.me/bizflow_by" target="_blank" rel="noopener">Написать в Telegram</a>
+</div>
+</section>
+</main>
+<footer>Каталог обновлён 02.01.2027</footer>
+</div>
+<script>
+(function () {
+  var grid = document.getElementById('grid');
+  var form = document.getElementById('filters');
+  var count = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function norm(s) { return s.toLowerCase().replace(/ё/g, 'е').trim(); }
+  function value(name) { var el = form.elements[name]; return el ? el.value : ''; }
+
+  function compare(mode) {
+    return function (a, b) {
+      if (mode === 'new') {
+        return (Number(b.dataset.updated) - Number(a.dataset.updated)) ||
+               (Number(a.dataset.i) - Number(b.dataset.i));
+      }
+      var x = Number(a.dataset.price), y = Number(b.dataset.price);
+      if (!x || !y) { return (x ? 0 : 1) - (y ? 0 : 1); }  /* без цены — в конце */
+      return mode === 'cheap' ? x - y : y - x;
+    };
+  }
+
+  function apply() {
+    var region = value('region'), cat = value('category'), partner = value('partner');
+    var words = norm(value('q')).split(/\s+/).filter(Boolean);
+    var shown = 0;
+    cards.slice().sort(compare(value('sort'))).forEach(function (card) {
+      var d = card.dataset, text = norm(d.search);
+      var ok = (!region || d.region === region) &&
+               (!cat || d.category === cat) &&
+               (!partner || d.partner === partner) &&
+               words.every(function (w) { return text.indexOf(w) !== -1; });
+      card.hidden = !ok;
+      if (ok) { shown += 1; }
+      grid.appendChild(card);
+    });
+    count.textContent = 'Найдено объектов: ' + shown;
+    empty.hidden = shown !== 0;
+  }
+
+  form.addEventListener('input', apply);
+  form.addEventListener('change', apply);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.addEventListener('reset', function () { setTimeout(apply, 0); });
+  apply();
+})();
+</script>
+</body>
+</html>
